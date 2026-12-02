@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T18:33:18.998087",
+  "generated_at": "2026-12-02T01:25:54.107325",
   "sources": [
     {
       "name": "On the Move (聚合 - 全欧洲)",
@@ -19,7 +19,7 @@
       "name": "Res Artis Open Calls",
       "type": "rss",
       "url": "https://resartis.org/open-calls/feed/",
-      "status": "❌ SSLError",
+      "status": "⚠️ no items in feed",
       "count": 0
     },
     {
@@ -82,7 +82,7 @@
       "name": "La Bonne (Centre de Cultura de Dones)",
       "type": "html",
       "url": "https://labonne.org/temes/noticies/",
-      "status": "❌ SSLError",
+      "status": "✅ 0 items",
       "count": 0
     },
     {
@@ -151,8 +151,8 @@
   ],
   "summary": {
     "total_sources": 21,
-    "ok": 11,
-    "failed": 7,
-    "warned": 3
+    "ok": 12,
+    "failed": 5,
+    "warned": 4
   }
 }

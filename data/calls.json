@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T18:33:18.998087",
+  "generated_at": "2026-12-02T01:25:54.107325",
   "total": 59,
   "calls": [
     {
@@ -43,6 +43,26 @@
       ],
       "first_seen": "2026-06-16T11:12:41.852366",
       "is_new": false
+    },
+    {
+      "id": "f9ad8981ea64",
+      "title": "Opportunities in December 2026",
+      "url": "https://hyperallergic.com/opportunities-in-december-2026/",
+      "source": "Hyperallergic Opportunities",
+      "location": "US/International",
+      "tags": [
+        "aggregator",
+        "us"
+      ],
+      "snippet": "Residencies, fellowships, grants, and open calls from the Vilcek Foundation, Ucross, the University of Michigan and more in our monthly list of opportunities for artists, writers, and art workers.",
+      "deadline": null,
+      "deadline_raw": null,
+      "priority_score": 1,
+      "matched_keywords": [
+        "2026"
+      ],
+      "first_seen": "2026-12-02T01:26:21.318371",
+      "is_new": true
     },
     {
       "id": "e969ea6065a8",
@@ -262,26 +282,6 @@
         "women"
       ],
       "first_seen": "2026-05-04T20:48:25.818580",
-      "is_new": false
-    },
-    {
-      "id": "525547f7fd29",
-      "title": "Opportunities in April 2026",
-      "url": "https://hyperallergic.com/opportunities-april-2026/",
-      "source": "Hyperallergic Opportunities",
-      "location": "US/International",
-      "tags": [
-        "aggregator",
-        "us"
-      ],
-      "snippet": "Residencies, fellowships, grants, and open calls from Banff Centre, the Vilcek Foundation, and more in our monthly list of opportunities for artists, writers, and art workers.",
-      "deadline": null,
-      "deadline_raw": null,
-      "priority_score": 1,
-      "matched_keywords": [
-        "2026"
-      ],
-      "first_seen": "2026-05-04T20:48:25.818881",
       "is_new": false
     },
     {
@@ -1097,7 +1097,7 @@
       "priority_score": 0,
       "matched_keywords": [],
       "first_seen": "2026-11-30T18:35:04.077967",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "6cc787af86a2",
