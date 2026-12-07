@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T15:19:59.487754",
-  "total": 59,
+  "generated_at": "2026-12-07T18:39:04.693535",
+  "total": 58,
   "calls": [
     {
       "id": "7bb5c8297853",
@@ -618,25 +618,6 @@
       "priority_score": 0,
       "matched_keywords": [],
       "first_seen": "2026-09-18T10:42:23.237337",
-      "is_new": false
-    },
-    {
-      "id": "baa8162a3efe",
-      "title": "International Fellowship »Zwangsarbeit/en – Work Force/d« Awarded for the First Time",
-      "url": "https://www.akademie-solitude.de/en/news/internationales-stipendium-zwangsarbeit-en-work-force-d-erstmals-vergeben/",
-      "source": "Akademie Schloss Solitude News",
-      "location": "Stuttgart, DE",
-      "tags": [
-        "tech",
-        "web-residency",
-        "prestigious"
-      ],
-      "snippet": "",
-      "deadline": null,
-      "deadline_raw": null,
-      "priority_score": 0,
-      "matched_keywords": [],
-      "first_seen": "2026-08-14T07:25:19.025153",
       "is_new": false
     },
     {
