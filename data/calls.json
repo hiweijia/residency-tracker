@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T17:45:44.424999",
-  "total": 58,
+  "generated_at": "2026-12-09T20:05:14.268184",
+  "total": 59,
   "calls": [
     {
       "id": "7bb5c8297853",
@@ -1040,6 +1040,25 @@
       "priority_score": 0,
       "matched_keywords": [],
       "first_seen": "2026-05-04T20:49:24.071425",
+      "is_new": false
+    },
+    {
+      "id": "d8e071a27a49",
+      "title": "Open Call for New Media Artists in The United States and Canada",
+      "url": "https://www.delfinafoundation.com/open-calls/current/open-call-for-new-media-artists-in-the-united-states-and-canada/",
+      "source": "Delfina Foundation Open Calls",
+      "location": "London",
+      "tags": [
+        "postcolonial",
+        "women",
+        "prestigious"
+      ],
+      "snippet": "Open Call for New Media Artists in The United States and Canada",
+      "deadline": null,
+      "deadline_raw": null,
+      "priority_score": 0,
+      "matched_keywords": [],
+      "first_seen": "2026-05-04T20:49:24.071570",
       "is_new": false
     },
     {
