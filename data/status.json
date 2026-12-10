@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T20:05:14.268184",
+  "generated_at": "2026-12-10T22:03:02.826235",
   "sources": [
     {
       "name": "On the Move (聚合 - 全欧洲)",
@@ -40,8 +40,8 @@
       "name": "Akimbo",
       "type": "rss",
       "url": "https://akimbo.ca/feed/",
-      "status": "⚠️ no items in feed",
-      "count": 0
+      "status": "✅ 10 items",
+      "count": 10
     },
     {
       "name": "Hyperallergic Opportunities",
@@ -151,8 +151,8 @@
   ],
   "summary": {
     "total_sources": 21,
-    "ok": 12,
+    "ok": 13,
     "failed": 5,
-    "warned": 4
+    "warned": 3
   }
 }

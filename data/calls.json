@@ -1,7 +1,68 @@
 {
-  "generated_at": "2026-12-09T20:05:14.268184",
-  "total": 59,
+  "generated_at": "2026-12-10T22:03:02.826235",
+  "total": 69,
   "calls": [
+    {
+      "id": "81ce4a628073",
+      "title": "Roda Medhat: Horses",
+      "url": "https://akimbo.ca/postings/roda-medhat-horses",
+      "source": "Akimbo",
+      "location": "Canada/International",
+      "tags": [
+        "aggregator",
+        "north-america"
+      ],
+      "snippet": "December 9, 2026 – January 16, 2027 Opening Reception: Wednesday, December 9, 7–9pm Capsules Artist Resources, Toronto Capsules is very proud to invite you to...",
+      "deadline": "2026-12-09T00:00:00",
+      "deadline_raw": "December 9, 2026",
+      "priority_score": 2,
+      "matched_keywords": [
+        "2026",
+        "2027"
+      ],
+      "first_seen": "2026-12-10T22:03:27.934568",
+      "is_new": true
+    },
+    {
+      "id": "5beae42f6d05",
+      "title": "Call for Emerging Artists: Public Art Banner Program 2027, City of Mississauga",
+      "url": "https://akimbo.ca/postings/call-for-emerging-artists-public-art-banner-program-2027-city-of-mississauga",
+      "source": "Akimbo",
+      "location": "Canada/International",
+      "tags": [
+        "aggregator",
+        "north-america"
+      ],
+      "snippet": "Submission Deadline: January 11, 2027 by 11:59pm ET The City of Mississauga’s Public Art Program seeks to commission an emerging artist, artist team, or...",
+      "deadline": "2027-01-11T00:00:00",
+      "deadline_raw": "January 11, 2027",
+      "priority_score": 1,
+      "matched_keywords": [
+        "2027"
+      ],
+      "first_seen": "2026-12-10T22:03:27.935800",
+      "is_new": true
+    },
+    {
+      "id": "c912d3a110c8",
+      "title": "Call for Submissions: TRACES Fibre Art Exhibition",
+      "url": "https://akimbo.ca/postings/call-for-submissions:-traces-fibre-art-exhibition",
+      "source": "Akimbo",
+      "location": "Canada/International",
+      "tags": [
+        "aggregator",
+        "north-america"
+      ],
+      "snippet": "Presented by RACOR as part of Art et Santé Mentale Week 2027 Call for Submissions: TRACES Fibre Art Exhibition Submission Deadline: Friday, January 15, 2027,...",
+      "deadline": "2027-01-15T00:00:00",
+      "deadline_raw": "January 15, 2027",
+      "priority_score": 1,
+      "matched_keywords": [
+        "2027"
+      ],
+      "first_seen": "2026-12-10T22:03:27.933884",
+      "is_new": true
+    },
     {
       "id": "7bb5c8297853",
       "title": "Over $100,000 in Prizes and New Public Art Opportunities at 2027 ArtFields Festival",
@@ -43,6 +104,66 @@
       ],
       "first_seen": "2026-06-16T11:12:41.852366",
       "is_new": false
+    },
+    {
+      "id": "6b70fa749d7f",
+      "title": "Call for Applications: THIRDSPACE Emerging Artist Summer Residency 2027, OCAD University",
+      "url": "https://akimbo.ca/postings/call-for-applications-thirdspace-emerging-artist-summer-residency-2027-ocad-university",
+      "source": "Akimbo",
+      "location": "Canada/International",
+      "tags": [
+        "aggregator",
+        "north-america"
+      ],
+      "snippet": "Apply to OCAD University’s summer residency for emerging artists. This year’s edition will be led by Toronto-based artist Alex McLeod. Info Session: January 27,...",
+      "deadline": null,
+      "deadline_raw": null,
+      "priority_score": 1,
+      "matched_keywords": [
+        "2027"
+      ],
+      "first_seen": "2026-12-10T22:03:27.934213",
+      "is_new": true
+    },
+    {
+      "id": "3f2fad1d9e86",
+      "title": "Propeller Artist Market 2026",
+      "url": "https://akimbo.ca/postings/propeller-artist-market-2026",
+      "source": "Akimbo",
+      "location": "Canada/International",
+      "tags": [
+        "aggregator",
+        "north-america"
+      ],
+      "snippet": "4th Annual Propeller Artist Market Saturday, December 12, 11am – 5pm Sunday, December 13, 11am – 4pm Free Admission The 4th annual Propeller Artist Market...",
+      "deadline": null,
+      "deadline_raw": null,
+      "priority_score": 1,
+      "matched_keywords": [
+        "2026"
+      ],
+      "first_seen": "2026-12-10T22:03:27.934880",
+      "is_new": true
+    },
+    {
+      "id": "2da628a3d941",
+      "title": "Final Weeks to Visit the Toronto Biennial of Art 2026",
+      "url": "https://akimbo.ca/postings/final-weeks-to-visit-the-toronto-biennial-of-art-2026",
+      "source": "Akimbo",
+      "location": "Canada/International",
+      "tags": [
+        "aggregator",
+        "north-america"
+      ],
+      "snippet": "Catch Things Fall Apart Before it’s Gone! As the 2026 Toronto Biennial of Art approaches its closing on December 20, there is still plenty to experience...",
+      "deadline": null,
+      "deadline_raw": null,
+      "priority_score": 1,
+      "matched_keywords": [
+        "2026"
+      ],
+      "first_seen": "2026-12-10T22:03:27.935173",
+      "is_new": true
     },
     {
       "id": "f9ad8981ea64",
@@ -564,6 +685,78 @@
       ],
       "first_seen": "2026-05-04T20:48:33.585064",
       "is_new": false
+    },
+    {
+      "id": "e49fca83f1f0",
+      "title": "Border Crossings Magazine Announces Mitch Speed as Editor",
+      "url": "https://akimbo.ca/postings/border-crossings-magazine-announces-mitch-speed-as-editor",
+      "source": "Akimbo",
+      "location": "Canada/International",
+      "tags": [
+        "aggregator",
+        "north-america"
+      ],
+      "snippet": "The Board of Directors of Border Crossings is pleased to announce the appointment of Mitch Speed as the magazine’s next Editor. Speed will assume the role on...",
+      "deadline": null,
+      "deadline_raw": null,
+      "priority_score": 0,
+      "matched_keywords": [],
+      "first_seen": "2026-12-10T22:03:27.933276",
+      "is_new": true
+    },
+    {
+      "id": "f55762df563f",
+      "title": "Brian Jungen to Represent Canada at La Biennale di Venezia 2028",
+      "url": "https://akimbo.ca/postings/brian-jungen-to-represent-canada-at-la-biennale-di-venezia-2028",
+      "source": "Akimbo",
+      "location": "Canada/International",
+      "tags": [
+        "aggregator",
+        "north-america"
+      ],
+      "snippet": "MEDIA RELEASE For immediate release Brian Jungen to represent Canada at the 62nd International Art Exhibition—La Biennale di Venezia OTTAWA, Monday, December 7,...",
+      "deadline": null,
+      "deadline_raw": null,
+      "priority_score": 0,
+      "matched_keywords": [],
+      "first_seen": "2026-12-10T22:03:27.935462",
+      "is_new": true
+    },
+    {
+      "id": "be9877a59dd4",
+      "title": "Oakville Galleries Announces Gaëtane Verna as New Executive Director",
+      "url": "https://akimbo.ca/postings/oakville-galleries-announces-gaetane-verna-as-new-executive-director",
+      "source": "Akimbo",
+      "location": "Canada/International",
+      "tags": [
+        "aggregator",
+        "north-america"
+      ],
+      "snippet": "Oakville Galleries is pleased to announce the appointment of Gaëtane Verna as its incoming Executive Director. “On behalf of the Board of Directors I am...",
+      "deadline": null,
+      "deadline_raw": null,
+      "priority_score": 0,
+      "matched_keywords": [],
+      "first_seen": "2026-12-10T22:03:27.936085",
+      "is_new": true
+    },
+    {
+      "id": "60ceed6f3af4",
+      "title": "Executive Director, Le Laboratoire d’art",
+      "url": "https://akimbo.ca/postings/executive-director-le-laboratoire-dart",
+      "source": "Akimbo",
+      "location": "Canada/International",
+      "tags": [
+        "aggregator",
+        "north-america"
+      ],
+      "snippet": "Version française en bas. Want to help shape the future of Toronto’s Francophone media arts community? As we celebrate our 20th anniversary, Le Labo d’art is...",
+      "deadline": null,
+      "deadline_raw": null,
+      "priority_score": 0,
+      "matched_keywords": [],
+      "first_seen": "2026-12-10T22:03:27.936346",
+      "is_new": true
     },
     {
       "id": "ae3ee9bf0c50",
