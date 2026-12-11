@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T22:03:02.826235",
+  "generated_at": "2026-12-11T22:57:28.705141",
   "total": 69,
   "calls": [
     {
@@ -21,26 +21,46 @@
         "2027"
       ],
       "first_seen": "2026-12-10T22:03:27.934568",
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "5beae42f6d05",
-      "title": "Call for Emerging Artists: Public Art Banner Program 2027, City of Mississauga",
-      "url": "https://akimbo.ca/postings/call-for-emerging-artists-public-art-banner-program-2027-city-of-mississauga",
+      "id": "8c269cc911d6",
+      "title": "Call for Submissions: OSA 11th International Miniature Print Biennale Exhibition",
+      "url": "https://akimbo.ca/postings/call-for-submissions-osa-11th-international-miniature-print-biennale-exhibition-rjmf2m",
       "source": "Akimbo",
       "location": "Canada/International",
       "tags": [
         "aggregator",
         "north-america"
       ],
-      "snippet": "Submission Deadline: January 11, 2027 by 11:59pm ET The City of Mississauga’s Public Art Program seeks to commission an emerging artist, artist team, or...",
-      "deadline": "2027-01-11T00:00:00",
-      "deadline_raw": "January 11, 2027",
+      "snippet": "Call for Submissions: Ottawa School of Art – 11th International Miniature Print Biennale Exhibition Submission Deadline: Friday, January 8, 2027 by 5pm ET All...",
+      "deadline": "2027-01-08T00:00:00",
+      "deadline_raw": "January 8, 2027",
       "priority_score": 1,
       "matched_keywords": [
         "2027"
       ],
-      "first_seen": "2026-12-10T22:03:27.935800",
+      "first_seen": "2026-12-11T22:57:53.424824",
+      "is_new": true
+    },
+    {
+      "id": "d56a8e340cf8",
+      "title": "Call for Submissions: Oeno Gallery’s 2027 Outdoor Sculpture Garden",
+      "url": "https://akimbo.ca/postings/call-for-submissions-oeno-gallerys-2027-outdoor-sculpture-garden",
+      "source": "Akimbo",
+      "location": "Canada/International",
+      "tags": [
+        "aggregator",
+        "north-america"
+      ],
+      "snippet": "15th Annual Outdoor Sculpture Exhibition Submission Deadline: January 14, 2027, 12pm ET Oeno Gallery invites professional sculptors to submit proposals for...",
+      "deadline": "2027-01-14T00:00:00",
+      "deadline_raw": "January 14, 2027",
+      "priority_score": 1,
+      "matched_keywords": [
+        "2027"
+      ],
+      "first_seen": "2026-12-11T22:57:53.425326",
       "is_new": true
     },
     {
@@ -61,6 +81,26 @@
         "2027"
       ],
       "first_seen": "2026-12-10T22:03:27.933884",
+      "is_new": false
+    },
+    {
+      "id": "15ff4988d895",
+      "title": "Ilze Godlevskis & Elizabete Ludviks: Puzurs, Nature’s Discoball",
+      "url": "https://akimbo.ca/postings/ilze-godlevskis-elizabete-ludviks-puzurs-natures-discoball",
+      "source": "Akimbo",
+      "location": "Canada/International",
+      "tags": [
+        "aggregator",
+        "north-america"
+      ],
+      "snippet": "Now Showing at Richmond Hill Public Library Puzurs, Nature’s Discoball Ilze Godlevskis & Elizabete Ludviks On display until January 31, 2027 Central Branch,...",
+      "deadline": "2027-01-31T00:00:00",
+      "deadline_raw": "January 31, 2027",
+      "priority_score": 1,
+      "matched_keywords": [
+        "2027"
+      ],
+      "first_seen": "2026-12-11T22:57:53.425596",
       "is_new": true
     },
     {
@@ -106,6 +146,26 @@
       "is_new": false
     },
     {
+      "id": "cb68f98457fe",
+      "title": "Call to Canadian Artists: 2027 Glenfiddich Artists in Residence Prize",
+      "url": "https://akimbo.ca/postings/call-to-canadian-artists-2027-glenfiddich-artists-in-residence-prize",
+      "source": "Akimbo",
+      "location": "Canada/International",
+      "tags": [
+        "aggregator",
+        "north-america"
+      ],
+      "snippet": "Glenfiddich Invites Canadian Artists to Apply for the 21st Annual Artists in Residence Program, a Renowned Residency Valued at Over $28,000 The prestigious...",
+      "deadline": null,
+      "deadline_raw": null,
+      "priority_score": 1,
+      "matched_keywords": [
+        "2027"
+      ],
+      "first_seen": "2026-12-11T22:57:53.425073",
+      "is_new": true
+    },
+    {
       "id": "6b70fa749d7f",
       "title": "Call for Applications: THIRDSPACE Emerging Artist Summer Residency 2027, OCAD University",
       "url": "https://akimbo.ca/postings/call-for-applications-thirdspace-emerging-artist-summer-residency-2027-ocad-university",
@@ -123,7 +183,7 @@
         "2027"
       ],
       "first_seen": "2026-12-10T22:03:27.934213",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3f2fad1d9e86",
@@ -143,7 +203,7 @@
         "2026"
       ],
       "first_seen": "2026-12-10T22:03:27.934880",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "2da628a3d941",
@@ -163,7 +223,7 @@
         "2026"
       ],
       "first_seen": "2026-12-10T22:03:27.935173",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "f9ad8981ea64",
@@ -702,61 +762,7 @@
       "priority_score": 0,
       "matched_keywords": [],
       "first_seen": "2026-12-10T22:03:27.933276",
-      "is_new": true
-    },
-    {
-      "id": "f55762df563f",
-      "title": "Brian Jungen to Represent Canada at La Biennale di Venezia 2028",
-      "url": "https://akimbo.ca/postings/brian-jungen-to-represent-canada-at-la-biennale-di-venezia-2028",
-      "source": "Akimbo",
-      "location": "Canada/International",
-      "tags": [
-        "aggregator",
-        "north-america"
-      ],
-      "snippet": "MEDIA RELEASE For immediate release Brian Jungen to represent Canada at the 62nd International Art Exhibition—La Biennale di Venezia OTTAWA, Monday, December 7,...",
-      "deadline": null,
-      "deadline_raw": null,
-      "priority_score": 0,
-      "matched_keywords": [],
-      "first_seen": "2026-12-10T22:03:27.935462",
-      "is_new": true
-    },
-    {
-      "id": "be9877a59dd4",
-      "title": "Oakville Galleries Announces Gaëtane Verna as New Executive Director",
-      "url": "https://akimbo.ca/postings/oakville-galleries-announces-gaetane-verna-as-new-executive-director",
-      "source": "Akimbo",
-      "location": "Canada/International",
-      "tags": [
-        "aggregator",
-        "north-america"
-      ],
-      "snippet": "Oakville Galleries is pleased to announce the appointment of Gaëtane Verna as its incoming Executive Director. “On behalf of the Board of Directors I am...",
-      "deadline": null,
-      "deadline_raw": null,
-      "priority_score": 0,
-      "matched_keywords": [],
-      "first_seen": "2026-12-10T22:03:27.936085",
-      "is_new": true
-    },
-    {
-      "id": "60ceed6f3af4",
-      "title": "Executive Director, Le Laboratoire d’art",
-      "url": "https://akimbo.ca/postings/executive-director-le-laboratoire-dart",
-      "source": "Akimbo",
-      "location": "Canada/International",
-      "tags": [
-        "aggregator",
-        "north-america"
-      ],
-      "snippet": "Version française en bas. Want to help shape the future of Toronto’s Francophone media arts community? As we celebrate our 20th anniversary, Le Labo d’art is...",
-      "deadline": null,
-      "deadline_raw": null,
-      "priority_score": 0,
-      "matched_keywords": [],
-      "first_seen": "2026-12-10T22:03:27.936346",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "ae3ee9bf0c50",
