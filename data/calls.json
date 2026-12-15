@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T20:59:06.806926",
-  "total": 69,
+  "generated_at": "2026-12-15T00:46:58.133980",
+  "total": 70,
   "calls": [
     {
       "id": "81ce4a628073",
@@ -42,6 +42,26 @@
       ],
       "first_seen": "2026-12-11T22:57:53.424824",
       "is_new": false
+    },
+    {
+      "id": "0afe9d0abebf",
+      "title": "Call for Applications: Gichigami Artist Residency, Thunder Bay Art Gallery",
+      "url": "https://akimbo.ca/postings/call-for-applications-gichigami-artist-residency-thunder-bay-art-gallery-2bmu8q",
+      "source": "Akimbo",
+      "location": "Canada/International",
+      "tags": [
+        "aggregator",
+        "north-america"
+      ],
+      "snippet": "Call for Indigenous Artists: Gichigami Artist Residency Submission Deadline: January 11, 2027, 9:00am ET Thunder Bay Art Gallery invites Indigenous artists,...",
+      "deadline": "2027-01-11T00:00:00",
+      "deadline_raw": "January 11, 2027",
+      "priority_score": 1,
+      "matched_keywords": [
+        "2027"
+      ],
+      "first_seen": "2026-12-15T00:47:22.789269",
+      "is_new": true
     },
     {
       "id": "d56a8e340cf8",
@@ -203,26 +223,6 @@
         "2026"
       ],
       "first_seen": "2026-12-10T22:03:27.934880",
-      "is_new": false
-    },
-    {
-      "id": "2da628a3d941",
-      "title": "Final Weeks to Visit the Toronto Biennial of Art 2026",
-      "url": "https://akimbo.ca/postings/final-weeks-to-visit-the-toronto-biennial-of-art-2026",
-      "source": "Akimbo",
-      "location": "Canada/International",
-      "tags": [
-        "aggregator",
-        "north-america"
-      ],
-      "snippet": "Catch Things Fall Apart Before it’s Gone! As the 2026 Toronto Biennial of Art approaches its closing on December 20, there is still plenty to experience...",
-      "deadline": null,
-      "deadline_raw": null,
-      "priority_score": 1,
-      "matched_keywords": [
-        "2026"
-      ],
-      "first_seen": "2026-12-10T22:03:27.935173",
       "is_new": false
     },
     {
@@ -799,6 +799,25 @@
       "matched_keywords": [],
       "first_seen": "2026-05-30T08:29:41.408698",
       "is_new": false
+    },
+    {
+      "id": "c7fa9d293f57",
+      "title": "Call for Web Residencies No. 23 »WHAT IF …? Manuals for Uncertain Times«",
+      "url": "https://www.akademie-solitude.de/en/news/call-for-web-residencies-no-23-what-if-manuals-for-uncertain-times/",
+      "source": "Akademie Schloss Solitude News",
+      "location": "Stuttgart, DE",
+      "tags": [
+        "tech",
+        "web-residency",
+        "prestigious"
+      ],
+      "snippet": "",
+      "deadline": null,
+      "deadline_raw": null,
+      "priority_score": 0,
+      "matched_keywords": [],
+      "first_seen": "2026-12-15T00:47:27.279545",
+      "is_new": true
     },
     {
       "id": "e86496a5501c",
