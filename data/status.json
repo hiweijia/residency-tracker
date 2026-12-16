@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T00:46:58.133980",
+  "generated_at": "2026-12-16T01:58:24.361760",
   "sources": [
     {
       "name": "On the Move (聚合 - 全欧洲)",
@@ -19,7 +19,7 @@
       "name": "Res Artis Open Calls",
       "type": "rss",
       "url": "https://resartis.org/open-calls/feed/",
-      "status": "⚠️ no items in feed",
+      "status": "❌ HTTP 202",
       "count": 0
     },
     {
@@ -68,8 +68,8 @@
       "name": "Sant Andreu Contemporani",
       "type": "html",
       "url": "https://santandreucontemporani.org/es/convocatorias-es/",
-      "status": "✅ 27 items",
-      "count": 27
+      "status": "✅ 0 items",
+      "count": 0
     },
     {
       "name": "Santa Mònica",
@@ -82,7 +82,7 @@
       "name": "La Bonne (Centre de Cultura de Dones)",
       "type": "html",
       "url": "https://labonne.org/temes/noticies/",
-      "status": "✅ 0 items",
+      "status": "❌ HTTP 202",
       "count": 0
     },
     {
@@ -103,7 +103,7 @@
       "name": "Espai Souvenir",
       "type": "html",
       "url": "https://espaisouvenir.com/",
-      "status": "✅ 0 items",
+      "status": "❌ ConnectionError",
       "count": 0
     },
     {
@@ -138,8 +138,8 @@
       "name": "Delfina Foundation Open Calls",
       "type": "html",
       "url": "https://www.delfinafoundation.com/open-calls/current/",
-      "status": "✅ 7 items",
-      "count": 7
+      "status": "✅ 0 items",
+      "count": 0
     },
     {
       "name": "AFIELD",
@@ -151,8 +151,8 @@
   ],
   "summary": {
     "total_sources": 21,
-    "ok": 13,
-    "failed": 5,
-    "warned": 3
+    "ok": 11,
+    "failed": 8,
+    "warned": 2
   }
 }
