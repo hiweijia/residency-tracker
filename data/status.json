@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T11:35:26.648609",
+  "generated_at": "2026-12-20T11:43:59.678510",
   "sources": [
     {
       "name": "On the Move (聚合 - 全欧洲)",
@@ -19,7 +19,7 @@
       "name": "Res Artis Open Calls",
       "type": "rss",
       "url": "https://resartis.org/open-calls/feed/",
-      "status": "❌ HTTP 202",
+      "status": "❌ ConnectionError",
       "count": 0
     },
     {
@@ -96,14 +96,14 @@
       "name": "Homesession",
       "type": "html",
       "url": "https://www.homesession.org/",
-      "status": "✅ 0 items",
+      "status": "❌ ConnectTimeout",
       "count": 0
     },
     {
       "name": "Espai Souvenir",
       "type": "html",
       "url": "https://espaisouvenir.com/",
-      "status": "❌ ConnectionError",
+      "status": "❌ HTTP 403",
       "count": 0
     },
     {
@@ -117,14 +117,14 @@
       "name": "Piramidón",
       "type": "html",
       "url": "https://www.piramidon.com/en/",
-      "status": "✅ 0 items",
+      "status": "❌ ConnectTimeout",
       "count": 0
     },
     {
       "name": "Medialab Matadero (Madrid)",
       "type": "html",
       "url": "https://www.medialab-matadero.es/en/announcements",
-      "status": "❌ ConnectTimeout",
+      "status": "❌ HTTP 404",
       "count": 0
     },
     {
@@ -151,8 +151,8 @@
   ],
   "summary": {
     "total_sources": 21,
-    "ok": 11,
-    "failed": 8,
+    "ok": 9,
+    "failed": 10,
     "warned": 2
   }
 }
