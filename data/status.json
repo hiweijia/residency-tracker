@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T14:27:23.871526",
+  "generated_at": "2026-12-22T13:36:22.783295",
   "sources": [
     {
       "name": "On the Move (聚合 - 全欧洲)",
@@ -89,7 +89,7 @@
       "name": "La Escocesa",
       "type": "html",
       "url": "https://laescocesa.org/en/news/",
-      "status": "❌ HTTP 502",
+      "status": "❌ HTTP 500",
       "count": 0
     },
     {
